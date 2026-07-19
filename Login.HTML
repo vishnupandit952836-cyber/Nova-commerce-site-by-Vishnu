@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA — Sign In</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+
+    <a href="index.html" class="login-back">NOVA<span>.</span></a>
+
+    <div class="login-page-title">NOVA Store</div>
+
+    <div class="login-card">
+        <div class="brand">NOVA<span>.</span></div>
+        <div class="login-sub">Sign in to continue</div>
+
+        <div class="auth-form" id="loginForm">
+            <label>Username</label>
+            <input type="text" id="loginUser" placeholder="Enter your name" autocomplete="username">
+
+            <label>Password</label>
+            <input type="password" id="loginPass" placeholder="••••••••" autocomplete="current-password">
+
+            <button class="btn-primary" style="width:100%;margin-top:18px;" onclick="doLogin()">Log in</button>
+        </div>
+
+        <div class="auth-error" id="authError"></div>
+        <div class="auth-note">Demo login only — data sirf is browser mein save hota hai.</div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

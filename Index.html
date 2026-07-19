@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA — Everyday Tech, Precisely Made</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="nav wrap" style="padding-left:0;padding-right:0;">
+            <div class="brand">NOVA Commercesite<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#" onclick="return false;">New Arrivals</a></li>
+                <li><a href="#" onclick="return false;">Support</a></li>
+            </ul>
+            <div class="nav-right">
+                <div id="authBox"></div>
+                <button class="cart-btn" onclick="openCart()">
+                    🛒 Cart <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <div>
+                <div class="eyebrow">Precision hardware</div>
+                <h1>Everyday tech,<br>engineered to disappear.</h1>
+                <p>Considered gadgets for people who notice details — clean lines, honest materials, no gimmicks. Free
+                    shipping over ₹2,000, 7-day returns.</p>
+                <div class="hero-ctas">
+                    <button class="btn-primary"
+                        onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop the
+                        collection</button>
+                    <button class="btn-ghost" onclick="return false;">Our story</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="corner tl"></div>
+                <div class="corner br"></div>
+                <img src="main .png" alt="this is image">
+                <circle cx="100" cy="100" r="55" stroke="#4a9eff" stroke-width="1.5" opacity="0.6" />
+                <circle cx="100" cy="100" r="30" stroke="#d4af37" stroke-width="1.5" opacity="0.8" />
+                <line x1="100" y1="20" x2="100" y2="45" stroke="#4a9eff" stroke-width="1.5" />
+                <line x1="100" y1="155" x2="100" y2="180" stroke="#4a9eff" stroke-width="1.5" />
+                <line x1="20" y1="100" x2="45" y2="100" stroke="#4a9eff" stroke-width="1.5" />
+                <line x1="155" y1="100" x2="180" y2="100" stroke="#4a9eff" stroke-width="1.5" />
+                <circle cx="100" cy="100" r="6" fill="#d4af37" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="shop">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Shop the collection</h2>
+                <div class="filters" id="filters"></div>
+            </div>
+            <div class="grid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <div>© 2026 NOVA. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <div class="overlay" id="overlay" onclick="closeCart();"></div>
+    <div class="drawer" id="drawer">
+        <div class="drawer-head">
+            <h3>Your Cart</h3>
+            <button class="close-btn" onclick="closeCart()">✕</button>
+        </div>
+        <div class="drawer-items" id="drawerItems"></div>
+        <div class="drawer-foot">
+            <div class="total-row"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+            <button class="checkout-btn" onclick="checkout()">Checkout — Buy Now</button>
+        </div>
+    </div>
+
+    <!--
+        Login/signup modal removed from this page. The navbar "Login" button
+        (rendered by script.js into #authBox) now redirects to login.html,
+        a standalone sign-in page with a full-screen background image.
+    -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
